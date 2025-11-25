@@ -1,0 +1,4 @@
+﻿  UnitTest 7.1 кус.cpp
+     Creating library D:\Visual studio\Program 2.1\7.1 rec\x64\Debug\UnitTest 7.1 кус.lib and object D:\Visual studio\Program 2.1\7.1 rec\x64\Debug\UnitTest 7.1 кус.exp
+LINK : warning LNK4232: name UnitTest 7.1 кус.dll contains non-ASCII characters, DLL may not load on system with ANSI codepage other than 1251
+  UnitTest 7.1 кус.vcxproj -> D:\Visual studio\Program 2.1\7.1 rec\x64\Debug\UnitTest 7.1 кус.dll
